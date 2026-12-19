@@ -1,9 +1,9 @@
-> I don't actively maintain this repository.
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.**
 >
-> 
-> Why this scraper doesn't work on my side?
-> 
-> As I observed on the current Instagram website the website could respond with different elements or pages so this scraper might not work for some people. 
+> A complete, modern rewrite is available at **[Instagram-Comments-Scraper-2](https://github.com/AgiMaulana/Instagram-Comments-Scraper-2)** (lightweight async API engine + optional Playwright network interception, rich metadata, and Excel/CSV/JSON/JSONL exports).
+
+---
 
 # Instagram Comments Scraper
 
